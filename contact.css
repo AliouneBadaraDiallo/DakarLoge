@@ -1,0 +1,119 @@
+.navigation {
+background-color: #17324D;
+position: sticky;
+z-index: 1000;
+top: 0;
+}
+.navigation .navbar-brand {
+color: white;
+}
+.navigation .nav-link {
+color: white;
+}
+
+.contact {
+    padding: 50px;
+    background-color: #17324D;
+    color: white;
+    
+}
+.contact p {
+    font-size: 1.1rem;
+    margin: 20px auto 20px;
+    
+}
+
+.form-contact {
+max-width: 600px;
+margin: 50px auto 50px;
+display: flex;
+flex-direction: column;
+padding:  20px;
+}
+.form-contact label {
+margin-top: 15px;
+font-weight: 600;
+}
+.form-contact input,
+.form-contact textarea {
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 0;
+font-size: 1rem;
+}
+.form-contact input.invalide,
+.form-contact textarea.invalide {
+border-color: #dc3545;
+}
+.form-contact button {
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    background-color: #e0711d;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.contact-grille {
+    display: flex;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+    align-items: flex-start;
+}
+.coordonnees,
+.contact-grille .form-contact{
+    flex: 1;
+    margin: 0;
+    padding: 0;
+}
+
+.contact-grille h3{
+    text-align: left;
+    margin: 0 0 25px;
+    padding: 0 0 15px;
+    border-bottom: 1px solid #ccc;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.footer {
+background-color: #17324D;
+padding: 20px;
+text-align: center;
+color: white;
+}
+
+.newslater {
+    border: none;
+    margin: 0 0 10px;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+
+}
+.footer-infos a {
+    color: white;
+    text-decoration: none;
+}
+.footer-infos a:hover {
+    color: #e0711d;
+}
+.footer-dakarloge {
+    color: white;
+    padding-top: 25px;
+    margin-top: 35px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    font-size: 0.8rem;
+}
+.card {
+    scroll-margin-top: 80px;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+
+    

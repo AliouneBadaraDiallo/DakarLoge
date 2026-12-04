@@ -1,11 +1,115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
 <body>
-    
+    <section class="navigation">
+    <nav class="navbar navbar-expand-lg">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">DakarLoge</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#">Nos biens</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#chambres">Chambres meublées</a></li>
+            <li><a class="dropdown-item" href="#appartements">Appartements meublées</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#villas">Villa de rêve</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contact.html">Contact</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Trouvez votre logement" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Rechercher</button>
+      </form>
+    </div>
+  </div>
+</nav>
+    </section>
+    <section class="contact">
+    <h1>CONTACT</h1>
+   <p>Notre équipe est à votre disposition pour vous aider à trouver le logement idéal à Dakar.</p>
+   </section>
+   <section class="contact-grille">
+  <div class="coordonnees">
+    <h3>Coordonnées</h3>
+
+    <div class="info">
+      <i class="bi bi-geo-alt-fill"></i>
+      <div>
+        <small>Adresse</small>
+        <p>Hann Mariste 1, Dakar, Sénégal</p>
+      </div>
+    </div>
+
+    <div class="info">
+      <i class="bi bi-telephone-fill"></i>
+      <div>
+        <small>Téléphone</small>
+        <p><a href="tel:+221338552222">+221 33 855 22 22</a></p>
+      </div>
+    </div>
+
+    <div class="info">
+      <i class="bi bi-envelope-fill"></i>
+      <div>
+        <small>Email</small>
+        <p><a href="mailto:DakarLoge@gmail.com">DakarLoge@gmail.com</a></p>
+      </div>
+    </div>
+
+    <div class="info">
+      <i class="bi bi-clock-fill"></i>
+      <div>
+        <small>Horaires</small>
+        <p>Lundi - Samedi : 8h - 18h</p>
+      </div>
+    </div>
+  </div>
+   <form class="form-contact" id="formContact" novalidate>
+    <h3>Ecrivez-nous</h3>
+  <label for="nom">Nom</label>
+  <input type="text" id="nom" placeholder="Votre nom">
+  <small class="erreur"></small>
+
+  <label for="email">Email</label>
+  <input type="email" id="email" placeholder="Votre email">
+  <small class="erreur"></small>
+
+  <label for="message">Message</label>
+  <textarea id="message" rows="5" placeholder="Votre message"></textarea>
+  <small class="erreur"></small>
+
+  <button type="submit">Envoyer</button>
+  <p class="succes" id="succes"></p>
+   </form>
+   </section>
+  <footer class="footer">
+<h4>Restez connectés</h4>
+<form class="newslater" action=""method="post">
+<input type="email" placeholder="Votre email" required>
+<button type="button" class="btn btn-warning">Souscrire</button>
+</form>
+<div class="footer-infos">
+  <p>Hann Mariste 1 Dakar, Sénégal</p>
+  <p><a href="">Tel: +221338552222</a></p>
+   <p><a href="">Email: DakarLoge@gmail.com</a></p>
+</div>
+<p class="footer-dakarloge">©2026 DakarLoge. Tous droits réservés.</p>
+</footer>
+
 </body>
 </html>

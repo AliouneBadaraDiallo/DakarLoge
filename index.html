@@ -9,27 +9,26 @@
     <link rel="stylesheet" href="style.css">
     </head>
 <body>
-    <section class=" navigation">
-  <nav class="navbar navbar-expand-lg">
+  <section class="navigation">
+    <nav class="navbar navbar-expand-lg">
   <div class="container-fluid">
     <a class="navbar-brand" href="#">DakarLoge</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+    <button class="navbar-toggler" type="button" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"></button>
       <span class="navbar-toggler-icon"></span>
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Nos biens
-          </a>
+          <a class="nav-link dropdown-toggle" href="#">Nos biens</a>
           <ul class="dropdown-menu">
-            <li><a class="dropdown-item" href="#">Chambres meublées</a></li>
-            <li><a class="dropdown-item" href="#">Appartements meublées</a></li>
-            <li><a class="dropdown-item" href="#">Villa à louer</a></li>
+            <li><a class="dropdown-item" href="#chambres">Chambres meublées</a></li>
+            <li><a class="dropdown-item" href="#appartements">Appartements meublées</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#villas">Villa de rêve</a></li>
           </ul>
         </li>
         <li class="nav-item">
-          <a class="nav-link disabled" aria-disabled="true">Contact</a>
+          <a class="nav-link" href="contact.html">Contact</a>
         </li>
       </ul>
       <form class="d-flex" role="search">
@@ -46,46 +45,61 @@
       </video>
       <div class="contenu">
     <h1>Bienvenue sur DAKARLOGE</h1>
-    <p>DakarLoge est une plateforme dédiée à la recherche et à la présentation de logement à Dakar. Elle permet aux utilisateurs de découvrir facilement différentes offres de location : chambres meublés, appartements meublés et maisons. Nous vous accompagnons dans votre recherche afin de trouver un logement adapté à vos besoins et à votre budget.</P>
+    <p class="slogan">Trouvez votre logement idéal à Dakar</p>
       </div>
-    </section>
-    <section class="location">
-        <h3>Découvrez nos biens</h3>
+      </section>
+      <section class="apropos">
+        <div class="apropos-image">
+          <img src="Dakar.jpg">
+          </div>
+          <div class="apropos-text">
+       <h2>Qui sommes-nous?</h2>
+        <p>DakarLoge est une plateforme dédiée à la recherche et à la présentation de logements à Dakar. Nous mettons en relation les propriétaires et les personnes à la recherche d'un logement en toute transparence.<br>
+        Que vous soyez étudiant, professionnel en déplacement, famille ou touriste, nous vous aidons à trouver un bien adapté à vos besoins et à votre budget, dans les quartiers les plus recherchés de Dakar.</p>
+        <p><strong>Notre engagement :</strong> des annonces claires, des prix affichés et un accompagnement de qualité.</p>
+      </div>
+      </section>
+      <section class="tarifs">
+        <h2>Bénéficiez des meilleurs tarifs en réservant<br>
+           directement sur le site web</h2>
+      </section>
+<section class="location">
+        <h3>Découvrez le confort authentique</h3>
          <div class="biens">
-        <div class="card">
-  <img src="Chambre Meublée.jpg" class="card-img-top" alt="...">
+        <div class="card"id="chambres">
+  <img src="Chambre Meublée.jpg" class="card-img-top" alt="Chambre meublée à Mermoz">
   <div class="card-body">
     <h5 class="card-title">Chambre Meublée</h5>
-    <p class="card-text">Chambre meublée avec lit double, climatisation et salle de bain privée.</br>
-    <i class="bi bi-geo-alt-fill"></i>Mermoz</br> 
-    <i class="bi bi-coin"></i>30 000 FCFA/Nuitée</br> 
-    <i class="bi bi-telephone-fill"></i>Tel:+221 77 700 00 04</br>
+    <p class="card-text">Chambre meublée avec lit double, climatisation et salle de bain privée.<br>
+    <i class="bi bi-geo-alt-fill"></i>Mermoz<br> 
+    <i class="bi bi-coin"></i>30 000 FCFA/Nuitée<br> 
+    <i class="bi bi-telephone-fill"></i>Tel:+221 77 700 00 04<br>
     </p>
     <button type="button" class="btn btn-warning">Réservez maintenant</button>
   </div>
   </div>
-<div class="card">
-  <img src="Appartements meublés.jpg" class="card-img-top" alt="...">
+<div class="card"id="appartements">
+  <img src="Appartements meublés.jpg" class="card-img-top" alt="Appartements meublées à Almadies">
   <div class="card-body">
     <h5 class="card-title">Appartement Lumineux</h5>
     <p class="card-text">
-      Appartement 3 pièces avec salon spacieux, cuisine équipée et climatisation.</br>
-      <i class="bi bi-geo-alt-fill"></i>Almadies</br> 
-    <i class="bi bi-coin"></i>80 000 FCFA/Nuitée</br> 
-    <i class="bi bi-telephone-fill"></i>Tel:+221 77 700 00 05</br>
+ 3 pièces avec salon spacieux, cuisine équipée et climatisation.<br>
+      <i class="bi bi-geo-alt-fill"></i>Almadies<br> 
+    <i class="bi bi-coin"></i>80 000 FCFA/Nuitée<br> 
+    <i class="bi bi-telephone-fill"></i>Tel:+221 77 700 00 05<br>
     </p>
     <button type="button" class="btn btn-warning">Réservez maintenant</button>
 </div>
 </div>
-<div class="card">
-  <img src="Villa à louer.jpg" class="card-img-top" alt="...">
+<div class="card"id="villas">
+  <img src="Villa à louer.jpg" class="card-img-top" alt="Villa à louer Yoff">
   <div class="card-body">
   <h5 class="card-title">Villa de rêve</h5>
     <p class="card-text">
-      Villa moderne de 4 chambres avec piscine, jardin et terrasse.</br>
-     <i class="bi bi-geo-alt-fill"></i>Yoff</br> 
-    <i class="bi bi-coin"></i>150 000 FCFA/Nuitée</br> 
-    <i class="bi bi-telephone-fill"></i>Tel:+221 77 700 00 06</br> 
+      Villa moderne de 4 chambres avec piscine, jardin et terrasse.<br>
+     <i class="bi bi-geo-alt-fill"></i>Yoff<br> 
+    <i class="bi bi-coin"></i>150 000 FCFA/Nuitée<br> 
+    <i class="bi bi-telephone-fill"></i>Tel:+221 77 700 00 06<br> 
     </p>
     <button type="button" class="btn btn-warning">Réservez maintenant</button>
 </div>
@@ -94,16 +108,17 @@
 </section>
 <footer class="footer">
 <h4>Restez connectés</h4>
-<form class="newslater"action="" method="post">
+<form class="newslater" action=""method="post">
 <input type="email" placeholder="Votre email" required>
 <button type="button" class="btn btn-warning">Souscrire</button>
 </form>
-<div>
+<div class="footer-infos">
   <p>Hann Mariste 1 Dakar, Sénégal</p>
   <p><a href="">Tel: +221338552222</a></p>
    <p><a href="">Email: DakarLoge@gmail.com</a></p>
 </div>
-<p>©2026 DakarLoge tous droits réservés</p>
+<p class="footer-dakarloge">©2026 DakarLoge. Tous droits réservés.</p>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>
